@@ -1,0 +1,102 @@
+# Florin Health
+
+> The Florin app turns a few quick taps a day into a clear read on your gut: your usual, what shifted, and the patterns behind your rough days. Florin is a gut health tracking app from SNIFR, Inc., currently in early access.
+
+Key facts:
+
+- Florin is an app. It needs no hardware: you log bowel movements, symptoms and meals in a few taps.
+- Florin compares you with you. It builds "your usual" from your own recent entries, not population averages, and never labels a result "normal".
+- FloraScore is Florin's daily number, shown against your own usual range.
+- Ask Florin is an in-app wellness coach that answers from your own logs. It is not a clinician and does not diagnose or treat any condition.
+- Logging and the daily read are free. Florin membership adds the explanations behind each card; pricing is announced at launch.
+- Your health data is encrypted in transit and at rest, never sold, and you can export or delete it anytime.
+- Florin is built for people living with IBS-D and anyone who wants a clearer read on their gut.
+
+## Pages
+
+- [Home](https://www.florin.health/): what Florin does, how it works, the app, membership and FAQ
+- [About](https://www.florin.health/about): the founding story and team
+- [Journal](https://www.florin.health/blog): articles on the gut microbiome, IBS, diet and food sensitivities
+- [Contact](https://www.florin.health/contact): reach the team at hello@florin.health
+- [Join the beta](https://www.florin.health/#join): early access sign-up
+
+## Journal: Biome Diversity
+
+- [Constitutional Medicine and Personalized Digestive Wellness](https://www.florin.health/blog/constitutional-approach-digestive-wellness): The published Ayurvedic prakriti and microbiome research, what it can and cannot support, and how constitutional frameworks inform personalized digestive wellness
+- [Gut Microbiome Healing: Naturopathic and Conventional Care](https://www.florin.health/blog/naturopathic-vs-conventional-gut-healing): How naturopathic and conventional gut healing compare on the actual evidence, where the two converge, and how to build an integrative plan with both clinicians
+- [Medicinal Mushrooms and Gut Microbiome: A Complete Guide](https://www.florin.health/blog/medicinal-mushrooms-gut-microbiome-support): Species-level research and the amounts used in trials for turkey tail, reishi, chaga and shiitake, plus beta-glucan quality, interactions and the chaga kidney caution
+- [Seasonal Digestive Health: Your Gut Microbiome Year-Round](https://www.florin.health/blog/seasonal-gut-microbiome-changes): How the gut microbiome shifts across the year, what the seasonal and light-exposure research actually found, and how to eat and sleep with the seasons safely
+- [Stress, Gut Health, and the Vagus Nerve: A Natural Guide](https://www.florin.health/blog/vagus-nerve-stress-gut-health): How chronic stress reshapes the gut microbiome through the vagus nerve and HPA axis, which vagal practices help, and the adaptogen doses trials actually used
+- [The Microbiome and Detoxification: Supporting Elimination](https://www.florin.health/blog/liver-detoxification-pathways-gut-microbiome): The real hepatic biotransformation science, enterohepatic recirculation and beta-glucuronidase, what fibre and botanicals do, and which cleanse practices to avoid
+
+## Journal: Diet
+
+- [Digestive Wellness Signals That Predict Weight Management Success](https://www.florin.health/blog/digestive-wellness-signals-predict-weight-management): Fifteen digestive wellness signals, from stool consistency to satiety response, that research links to weight management success, and how to read your own.
+- [How Healthy Gut Bacteria Control Appetite and Cravings](https://www.florin.health/blog/healthy-gut-bacteria-appetite-cravings-control): How healthy gut bacteria shape appetite and cravings through hunger hormones, the gut-brain axis, and short chain fatty acids, plus what to change first.
+- [Intermittent Fasting and Your Gut Microbiome: A Timing Guide](https://www.florin.health/blog/intermittent-fasting-gut-microbiome-meal-timing): How intermittent fasting reshapes your gut microbiome, who should not fast, and why eating window timing matters more than window length.
+- [Microbiome Diversity and Weight Loss: More Species, Better Results](https://www.florin.health/blog/microbiome-diversity-weight-loss-bacterial-species): Microbiome diversity may matter more for weight loss than any single strain. How it is measured, what the research shows, and what genuinely rebuilds it.
+- [The Gut Microbiome Metabolism Connection: Beyond Calories](https://www.florin.health/blog/gut-microbiome-metabolism-connection-beyond-calories): Why calories in, calories out is incomplete science: the measured 116 kcal per day the gut microbiome moves, and what to track instead of the label.
+- [The Probiotic Paradox: Why Most Probiotic Supplements Fail](https://www.florin.health/blog/probiotic-paradox-why-supplements-fail): Colonization, not survival, is why most probiotics underdeliver. What the strain-by-strain evidence and studied doses actually support, and what tracking changes.
+
+## Journal: Fitness
+
+- [Fasting and Gut Microbiome: Advanced Performance Protocols](https://www.florin.health/blog/fasting-gut-microbiome-advanced-protocols): How fasting remodels the gut microbiome, which protocols preserve training quality, and the biomarkers to track. Includes contraindications and safety limits.
+- [Gut Health Tech Stack: Building for Performance Optimization](https://www.florin.health/blog/gut-health-tech-stack-performance-optimization): How to build a gut microbiome optimization tech stack in layers, from HRV and sleep tracking through symptom logging, CGM, and strategic assessment.
+- [Gut Microbiome Recovery for Athletes: Training and Performance](https://www.florin.health/blog/gut-microbiome-recovery-for-athletes): Microbiome optimization for athletes: how exercise reshapes gut bacteria, why hard sessions stress the gut barrier, and the protocol that protects both.
+- [Hunger Signaling and Body Composition: Biohacker Protocol](https://www.florin.health/blog/hunger-signaling-body-composition-biohacker-protocol): How microbiome performance optimization shapes hunger signaling in hard training blocks, plus the protocol for tracking appetite as a real biomarker.
+- [Microbiome Biomarkers vs. Traditional Performance Tracking](https://www.florin.health/blog/microbiome-biomarkers-vs-traditional-performance-tracking): An evidence-based comparison of microbiome biomarkers against HRV, CGM, and blood panels, ranking each on feedback speed, actionability, and cost per insight.
+- [Sleep, Stress, and Gut Microbiome: The Optimization Triangle](https://www.florin.health/blog/sleep-stress-gut-microbiome-optimization-triangle): Microbiome and sleep optimization run through the same network as stress. Here are the mechanisms linking all three, plus the protocols for each vertex.
+
+## Journal: Gastroenterology
+
+- [Advanced IBS Monitoring: How Clinical Care Is Changing](https://www.florin.health/blog/advanced-ibs-monitoring-clinical-care-shift): What is actually FDA cleared in GI artificial intelligence, what the economic and quality of life data show, and what advanced IBS monitoring changes in the consultation.
+- [Beyond IBS: Digestive Monitoring That Supports GI Care](https://www.florin.health/blog/digestive-monitoring-beyond-ibs-clinical-care): What the established GI tests actually achieve, from calprotectin to SeHCAT, and where at-home digestive monitoring fits. It does not detect or diagnose any condition.
+- [IBS Symptom Tracking: From Subjective to Objective Data](https://www.florin.health/blog/ibs-symptom-tracking-subjective-to-objective): Why symptom journals miss patterns, what the validated IBS measures actually achieve, and how to combine subjective and objective tracking without adding burden.
+- [IBS Symptoms Management: Beyond Traditional Monitoring](https://www.florin.health/blog/ibs-symptoms-management-beyond-food-diaries): IBS symptoms management has relied on memory and elimination diets for decades. Here are the Rome IV criteria, the trial evidence, and what objective monitoring adds.
+- [IBS Trigger Identification: Finding Your Personal Patterns](https://www.florin.health/blog/ibs-trigger-identification-personal-patterns): IBS trigger identification fails for predictable, documented reasons. Here is a four-week approach grounded in the diet, sleep, hormonal and stress evidence.
+- [The IBS Microbiome Connection: How Gut Bacteria Drive Symptoms](https://www.florin.health/blog/ibs-microbiome-connection-gut-bacteria-symptoms): What the microbiome evidence in IBS actually supports, the trial doses that have been studied, and why no microbiome test can diagnose irritable bowel syndrome.
+
+## Journal: Nutrition
+
+- [Beyond Elimination Diets: Smarter Food Sensitivity Detection](https://www.florin.health/blog/food-sensitivity-detection-beyond-elimination-diets): Elimination diets are slow and often inconclusive. Compare the modern food sensitivity detection methods, what each one measures, and how to sequence them.
+- [Hidden Food Triggers Standard Sensitivity Tests Miss](https://www.florin.health/blog/hidden-food-triggers-standard-tests-miss): Histamine, FODMAPs, lectins and enzyme gaps cause real symptoms no food sensitivity blood test can see. Learn the mechanisms, the thresholds and how to find yours.
+- [Histamine Intolerance and Gut Health: A Practical Guide](https://www.florin.health/blog/histamine-intolerance-gut-health-guide): Histamine intolerance links DAO enzyme capacity to your gut bacteria. See the genetics, the food data, the supplement doses used in trials and their safety limits.
+- [How to Heal Food Sensitivities Instead of Avoiding Foods](https://www.florin.health/blog/how-to-heal-food-sensitivities-gut-healing): Permanent avoidance is not the goal. See the gut barrier nutrients studied in real trials, the doses they used, their safety ceilings, and how reintroduction works.
+- [Real-Time Food Sensitivity Tracking: Beyond Guesswork Dieting](https://www.florin.health/blog/real-time-food-sensitivity-tracking): Food diaries rely on memory and IgG panels measure the wrong thing. See what the VOC and postprandial research actually shows, and how to build a tolerance map.
+- [The FODMAP Myth: Why You May Not Need Long-Term Restriction](https://www.florin.health/blog/fodmap-myth-microbiome-data-restriction): The low FODMAP diet works, but indefinite restriction costs microbial diversity. See the per-FODMAP trigger rates, the threshold doses, and the three-phase protocol.
+
+## Journal: Biome Science
+
+- [AI in Gut Health: Machine Learning and Microbiome Analysis](https://www.florin.health/blog/ai-machine-learning-gut-microbiome-analysis): How machine learning is applied to gut microbiome and VOC data, the accuracy figures actually reported in the literature, and the three documented reasons those figures often fail external validation
+- [Bristol Stool Scale and Modern Digestive Health Assessment](https://www.florin.health/blog/bristol-stool-scale-modern-digestive-assessment): The Bristol Stool Scale measures consistency, not biochemistry. What its validation studies actually show, and how VOC analysis fills the gap in digestive health assessment
+- [Gut Microbiome Research Breakthroughs in Digestive Health](https://www.florin.health/blog/gut-microbiome-research-breakthroughs-digestive-health): Gut microbiome research breakthroughs with the studies and numbers attached: the gut-brain axis, immunotherapy response, fiber trials in type 2 diabetes, and the limits of probiotics
+- [Gut Microbiome Science: How Digestive Health Research Advances](https://www.florin.health/blog/future-gut-microbiome-science-digestive-health): Where gut microbiome research stands now: multi-omics, precision nutrition, VOC analysis and machine learning, with the study sizes, effect sizes and external-validation failures behind each claim
+- [Gut Microbiome VOC Data: A Complete Guide to Molecular Signals](https://www.florin.health/blog/gut-microbiome-voc-data-molecular-signals): A complete guide to gut microbiome VOC data: what butyrate, sulfur compounds, indoles and methane reveal about how your microbiota is actually functioning, with the underlying research and numbers
+- [Stool Gas Analysis: How VOCs Reveal Gut Microbiome Health](https://www.florin.health/blog/stool-gas-analysis-vocs-gut-microbiome-health): The chemistry of stool gas analysis: how the fecal volatilome forms, how GC-MS and electronic noses compare, and what the reported sensitivity and specificity figures actually are
+
+## Journal: More
+
+- [15 Hidden Gut Microbiome Factors Sabotaging Your Weight Loss](https://www.florin.health/blog/hidden-gut-microbiome-factors-sabotaging-weight-loss): Fifteen gut microbiome factors that quietly stall weight loss, from bacterial diversity to sleep and stress, each with the study behind it and one lever to pull.
+- [Bristol Stool Scale Analysis: What Your Data Really Means](https://www.florin.health/blog/bristol-stool-scale-analysis-what-it-means): What the Bristol Stool Scale validation studies found, what each type indicates, the supplement trial evidence, and which stool changes need prompt medical evaluation.
+- [Fermented Foods vs. Probiotics: What Helps Your Gut More](https://www.florin.health/blog/fermented-foods-vs-probiotic-supplements): Fermented foods vs. probiotic supplements: measured trial data on diversity, kefir and fermented vegetables, plus who should be cautious and how to combine both
+- [Food Sensitivity vs. Food Allergy: The Key Differences](https://www.florin.health/blog/food-sensitivity-vs-food-allergy-differences): Food sensitivity and food allergy are different conditions. Learn how each one works, what the test performance data shows, and where gut tracking fits.
+- [Gut Microbiome Atlas: Mapping Bacterial Diversity and Health](https://www.florin.health/blog/gut-microbiome-atlas-bacterial-diversity): Mapping the gut microbiome: the real cell counts and gene catalogue sizes, dominant phyla, keystone species, diversity metrics, and how VOC analysis reveals community function
+- [Gut Microbiome Balance: Natural Approaches That Work](https://www.florin.health/blog/gut-microbiome-balance-natural-approaches): A naturopathic guide to gut microbiome balance: what erodes diversity, which natural approaches to digestive wellness hold up, and when to see a clinician
+- [Gut Microbiome Optimization for Cognitive Enhancement](https://www.florin.health/blog/gut-microbiome-optimization-cognitive-enhancement): A protocol-driven guide to gut microbiome optimization for cognitive enhancement, covering SCFA production, diversity targets, and HRV and CGM correlation.
+- [Gut Microbiome Restoration: Naturopathic Support for IBS](https://www.florin.health/blog/naturopathic-gut-microbiome-restoration-ibs): Naturopathic gut microbiome restoration for IBS: trial-level data on peppermint oil, berberine and strain-specific probiotics, with interactions and cautions kept
+- [Gut Microbiome Testing: Why Personalized Beats Generic Diets](https://www.florin.health/blog/gut-microbiome-testing-vs-generic-diet-plans): Gut microbiome testing explains why generic diet plans fail while personalized insights built on your own bacterial profile deliver better digestive wellness.
+- [IBS-D Early Warning Systems: The Science of Flare Prediction](https://www.florin.health/blog/ibs-d-early-warning-systems-flare-up-prediction): What the research on flare prediction and physiological monitoring actually shows, what the FDA has really cleared in GI, and why Florin's prediction remains design intent.
+- [Living With IBS-D: A Guide to Daily Symptom Management](https://www.florin.health/blog/living-with-ibs-d-daily-management-guide): A clinical guide to living with IBS-D: the four stages, five practical foundations, what the drug trials actually found, and the red flags that need prompt care.
+- [Microbiome Tracking: The Advanced Biohacker Protocol](https://www.florin.health/blog/advanced-microbiome-tracking-biohacker-protocol): Microbiome tracking is the missing biomarker in your performance stack. Here is the protocol for baselining, correlating with HRV and CGM, and iterating.
+- [VOC Analysis: From Laboratory Research to Home Microbiome Testing](https://www.florin.health/blog/voc-analysis-lab-to-home-microbiome-testing): How VOC analysis moved from laboratory GC-MS to at-home gut microbiome monitoring, what the peer-reviewed evidence shows including pooled sensitivity and specificity, and the limits that still remain
+- [Advanced Digestive Monitoring: Transforming Management of IBS and Gastrointestinal Diseases](https://www.florin.health/blog/advanced-digestive-monitoring-transforming-management-of-ibs-and-gastrointestinal-diseases): Revolutionary digestive monitoring technology delivers real-time IBS insights and personalized GI disease management through advanced data analysis.
+- [Advanced Gut Health Optimization for Biohackers](https://www.florin.health/blog/advanced-gut-health-optimization-for-biohackers): The ultimate biohacker's guide to tracking and optimizing your gut microbiome for peak performance and precision wellness.
+- [Food Sensitivity Detection Through Advanced Gut Health Tracking](https://www.florin.health/blog/food-sensitivity-detection-through-advanced-gut-health-tracking): Stop guessing with your diet. Learn how real-time microbiome tracking identifies food triggers and builds lasting tolerance.
+- [Gut Microbiome Optimization for Weight Loss & Digestive Wellness](https://www.florin.health/blog/gut-microbiome-optimization-for-weight-loss-digestive-wellness): Unlock optimal gut health with this essential guide covering energy, immunity, and mental clarity through microbiome optimization.
+- [Gut Microbiome Science: VOC Analysis and Digestive Health Research](https://www.florin.health/blog/gut-microbiome-science-voc-analysis-and-digestive-health-research): Explore breakthrough VOC analysis technology transforming IBS diagnosis and personalized digestive health monitoring.
+- [IBS-Focused Digestive Wellness Through Naturopathic Gut Microbiome Support](https://www.florin.health/blog/ibs-focused-digestive-wellness-through-naturopathic-gut-microbiome-support): Discover naturopathic IBS management through gut microbiome restoration, root-cause healing, and holistic wellness strategies.
+
+## Optional
+
+- [Privacy policy](https://www.florin.health/privacy)
+- [Terms of service](https://www.florin.health/terms-of-service)
