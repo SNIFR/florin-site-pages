@@ -1,8 +1,8 @@
-:HL["/_next/static/chunks/0zjlspydf6qnq.css","style"]
+:HL["/_next/static/chunks/0tcykprsazpqw.css","style"]
 :HL["/fonts/dm-sans-normal-latin.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/fonts/lora-normal-latin.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/images/blog/stool-gas-analysis-vocs-gut-microbiome-health.webp","image",{"fetchPriority":"high"}]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"stool-gas-analysis-vocs-gut-microbiome-health","s":["category"]},"h":65632,"c":"$Q3"}]]
 1:[["children",{"s":"blog","h":131136,"c":"$Q2"}]]
-0:{"b":"oyUW2BAy20RbJ8wt0vMQA","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}
+0:{"b":"-xGojkkRXhTFjC-KwABKm","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}
