@@ -1,0 +1,7 @@
+User-Agent: *
+Allow: /
+Disallow: /shop/
+Disallow: /api/
+
+Host: https://www.florin.health
+Sitemap: https://www.florin.health/sitemap.xml
