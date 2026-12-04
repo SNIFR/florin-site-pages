@@ -4,8 +4,10 @@
 
 Key facts:
 
-- Florin is an app. It needs no hardware: you log bowel movements, symptoms and meals in a few taps.
+- Florin is an app. It needs no hardware: you log bowel movements and symptoms in seconds, plus meals and a weekly check-in.
+- The goal is fewer rough days. Florin shows what tends to come before a symptom day (such as a food, a late dinner, a short night or a stressful week), suggests one next step, and the weekly check-in tracks belly pain, bloating and days the gut got in the way against your first weeks, so you can keep what helps.
 - Florin compares you with you. It builds "your usual" from your own recent entries, not population averages, and never labels a result "normal".
+- In development: a connection to Apple Health (including Apple Watch), so sleep and activity sit next to your logs and feed your patterns.
 - FloraScore is Florin's daily number, shown against your own usual range.
 - Ask Florin is an in-app wellness coach that answers from your own logs. It is not a clinician and does not diagnose or treat any condition.
 - Logging and the daily read are free. Florin membership adds the explanations behind each card; pricing is announced at launch.
@@ -15,6 +17,7 @@ Key facts:
 ## Pages
 
 - [Home](https://www.florin.health/): what Florin does, how it works, the app, membership and FAQ
+- [The Florin app](https://www.florin.health/app): every feature in detail: symptom and BM logging, meals, your usual, possible patterns, the weekly check-in, Ask Florin and clinician reports
 - [About](https://www.florin.health/about): the founding story and team
 - [Journal](https://www.florin.health/blog): articles on the gut microbiome, IBS, diet and food sensitivities
 - [Contact](https://www.florin.health/contact): reach the team at hello@florin.health

@@ -1,8 +1,8 @@
-:HL["/_next/static/chunks/2f_almk3mozai.css","style"]
+:HL["/_next/static/chunks/0irzlsdacofya.css","style"]
 :HL["/fonts/dm-sans-normal-latin.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/fonts/lora-normal-latin.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/images/blog/vagus-nerve-stress-gut-health.webp","image",{"fetchPriority":"high"}]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"vagus-nerve-stress-gut-health","s":["category"]},"h":65632,"c":"$Q3"}]]
 1:[["children",{"s":"blog","h":131136,"c":"$Q2"}]]
-0:{"b":"TKQgEg9ZV5udZ3Ji3jK1F","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}
+0:{"b":"xzVx9Qk578ZAIxpt3_sxC","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}
